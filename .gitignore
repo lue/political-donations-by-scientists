@@ -1,0 +1,14 @@
+# Raw FEC data (too large for git, download with 01_download_fec_data.py)
+data/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Parquet intermediates (regenerate from scripts)
+*.parquet
+
+# OS
+.DS_Store
